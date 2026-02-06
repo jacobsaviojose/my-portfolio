@@ -1,0 +1,28 @@
+:root {
+    /* Deep Space Theme */
+    --primary-blue: #00f2ff; /* Cyber Cyan */
+    --primary-purple: #bd00ff; /* Neon Purple */
+    
+    --bg-dark: #050511; /* Almost Black Blue */
+    --bg-darker: #02020a; /* Blackest Blue */
+    
+    --text-main: #f1f5f9;
+    --text-muted: #94a3b8;
+    
+    /* Glassmorphism 2.0 */
+    --glass-bg: rgba(255, 255, 255, 0.03);
+    --glass-border: rgba(255, 255, 255, 0.05);
+    --glass-shine: rgba(255, 255, 255, 0.1);
+    --glass-blur: blur(20px);
+    
+    --font-heading: 'Outfit', sans-serif; /* Modern Geometric */
+    --font-body: 'Inter', sans-serif;
+    
+    --anim-speed: 0.4s;
+    --ease-elastic: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+$primary-blue: var(--primary-blue);
+$primary-purple: var(--primary-purple);
+$bg-dark: var(--bg-dark);
+$glass-blur: var(--glass-blur);
